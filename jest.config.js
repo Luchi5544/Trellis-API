@@ -13,8 +13,8 @@ module.exports = {
   },
   transformIgnorePatterns: [
     // Keep ignoring node_modules EXCEPT ESM-only dependency chains used by
-    // Stellar, otplib, and sanitize-html, which must be transpiled for Jest.
-    '/node_modules/(?!(@stellar|@otplib|@noble|@scure|@exodus|stellar-base|uint8array-extras|smol-toml|eventsource|htmlparser2|dom-serializer|domhandler|domutils|domelementtype|entities)/)',
+    // Stellar, otplib, BullMQ, and sanitize-html, which must be transpiled for Jest.
+    '/node_modules/(?!(@nestjs/bullmq|@nestjs/bull-shared|@stellar|@otplib|@noble|@scure|@exodus|bullmq|stellar-base|uint8array-extras|smol-toml|eventsource|htmlparser2|dom-serializer|domhandler|domutils|domelementtype|entities)/)',
     '\\.pnp\\.[^\\/]+$',
   ],
   moduleNameMapper: {
